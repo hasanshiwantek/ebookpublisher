@@ -1,0 +1,108 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use Mail;
+use Illuminate\Mail\Mailable;
+use Validator;
+
+class EmailController extends Controller
+{
+    //
+
+    public function getlead(Request $request){
+
+        $validator = Validator::make($request->all(), [
+            'name' => 'required',
+            'email' => 'required',
+            'phone' => 'required',
+        ]);
+  
+        if ($validator->fails()) {
+            return response()->json([
+                        'error' => $validator->errors()->all()
+                    ]);
+        }
+       
+
+        $data["title"] = "The Publishing Geeks Lead";
+
+
+        $name= $request-> name;
+        $email= $request-> email;
+        $phone= $request-> phone;
+        $message= $request-> message;
+        $pageurl= $request-> pageurl;
+
+        $subject = 'The Publishing Geeks Lead';
+        $from= "armr90667@gmail.com";
+        $msg = $request->get('message');
+
+        $html = '<p>'. $name .'</p><br>';
+        $html .= '<p>'. $email .'</p><br>';
+        $html .= '<p>'. $phone .'</p><br>';
+        $html .= '<p>'. $message .'</p><br>';
+        $html .= '<p>'. $pageurl .'</p><br>';
+        
+        // foreach(['ahmed9887246@gmail.com'] as $emails)
+        Mail::send([], [], function($message)use($html, $subject, $from, $msg) {
+            $message->to('ahmed9887246@gmail.com','Ahmed Raza')->subject($subject)
+            ->from($from)
+            ->setBody($html, 'text/html');;
+        });
+        
+
+        // return response()->json(['success' => 'Your Form Has Been Submitted Successfully.']);
+        return redirect()->back()->withSuccess('Your Form Has Been Submitted Successfully.');
+
+
+    }
+}
+
+
+
+   <!-- <script type="text/javascript">
+      
+    $.ajaxSetup({
+        headers: {
+            'X-CSRF-TOKEN': $('meta[name="csrf-token"]').attr('content')
+        }
+    });
+  
+    $(".lead-form").click(function(e){
+    
+        e.preventDefault();
+     
+        var name = $("#cname").val();
+        var email = $("#cemail").val();
+        var phone = $("#cphone").val();
+        var message = $("#cmsg").val();
+        var pageurl = $("#pageurl").val();
+     
+        $.ajax({
+           type:'POST',
+           url:"{{ route('submit-lead') }}",
+           data:{name:name, email:email, phone:phone, message:message, pageurl:pageurl},
+           dataType: 'JSON',
+           success:function(data){
+                if($.isEmptyObject(data.error)){
+                    alert(data.success);
+                    location.reload();
+                }else{
+                    printErrorMsg(data.error);
+                }
+           }
+        });
+    
+    });
+  
+    function printErrorMsg (msg) {
+        $(".print-error-msg").find("ul").html('');
+        $(".print-error-msg").css('display','block');
+        $.each( msg, function( key, value ) {
+            $(".print-error-msg").find("ul").append('<li>'+value+'</li>');
+        });
+    }
+  
+</script> -->
