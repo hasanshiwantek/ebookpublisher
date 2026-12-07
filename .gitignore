@@ -17,4 +17,5 @@ yarn-error.log
 /.idea
 /.vscode
 /writers1.zip
-/public/assets
+/public/assets/images
+/public/public.zip
