@@ -51,7 +51,7 @@
                <div class="col-md-2 text-center">
                   <a href="/">
                      <div class="logo">
-                        <img src="assets/images/logo.png">
+                        <img src="assets/images/6.svg">
                      </div>
                   </a>
                </div>
@@ -600,6 +600,15 @@
    <!-- <script src="chat.js" type="text/javascript"></script> -->
 
    <style>
+/* .logo{
+
+width: 30% !important;
+max-width: 30%;
+
+} */
+
+
+
       .overlay-bg-new-popup {
          background: rgba(0, 0, 0, 0.8);
          position: absolute;
