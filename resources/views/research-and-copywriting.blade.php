@@ -50,7 +50,7 @@
             <div class="hd-txt">
                
                <h2>Get Your Wikipedia Page Maintained <br>By Our Experienced Team</h2>
-               <p>At The Publishing Geeks, we have experienced editors who can fix minor mistakes and convert the article into a better form.</p>
+               <p>At The eBook Publisher, we have experienced editors who can fix minor mistakes and convert the article into a better form.</p>
             </div>
          </div> -->
          <div class="col-sm-12 row inner-col-1-wiki">
@@ -59,7 +59,7 @@
                   <h4>Be <span>The Wiki-Genius</span> & Carve Your Name In The Online World
                   </h4>
                   <div class="news-head-para-st">
-                  <p>Getting an article published on Wikipedia might be the tipping point for your company’s popularity. The entire project requires extensive data, research, and a well-thought-out approach to attain immediate success. It is an arduous procedure where you need to ensure that the articles meet the standards and protocols of Wikipedia. So, connect with The Publishing Geeks and leave the task to us. We will finalize your project and remain in touch for regular updates.<br> Wiki writing experts and Wikipedia research experts – A combination that works miracles for our entire team. 
+                  <p>Getting an article published on Wikipedia might be the tipping point for your company’s popularity. The entire project requires extensive data, research, and a well-thought-out approach to attain immediate success. It is an arduous procedure where you need to ensure that the articles meet the standards and protocols of Wikipedia. So, connect with The eBook Publisher and leave the task to us. We will finalize your project and remain in touch for regular updates.<br> Wiki writing experts and Wikipedia research experts – A combination that works miracles for our entire team. 
                   </p>
                   </div>
                   
@@ -87,7 +87,7 @@
             <div class="col-md-6">
                <div class="hd-txt-inner ">
                   <h4>Enhance Your <span>Brand’s Reputation</span></h4>
-                  <p>The Publishing Geeks offers top-notch Wikipedia article writing services precisely tailored to meet the clients’ needs. As a Wikipedia page writing company, we manage to build a positive reputation for your brand on Wikipedia and the Web. We utilize our knowledge and skills to produce high-quality Wikipedia content that enhances the company's growth and productivity.
+                  <p>The eBook Publisher offers top-notch Wikipedia article writing services precisely tailored to meet the clients’ needs. As a Wikipedia page writing company, we manage to build a positive reputation for your brand on Wikipedia and the Web. We utilize our knowledge and skills to produce high-quality Wikipedia content that enhances the company's growth and productivity.
                   </p>
                   
                   
@@ -105,7 +105,7 @@
             <div class="col-md-6">
                <div class="hd-txt-inner ">
                   <h4>Build Your <span>Online Presence</span></h4>
-                  <p>Hiring a professional Wikipedia writer from The Publishing Geeks will ensure that your page is SEO-based and will offer high user engagement. Our Wikipedia copywriters are adept at researching, analyzing, and portraying relevant information for readers to be well aware of the theme and context. Contact us now and connect with our Wikipedia Writers for Hire.
+                  <p>Hiring a professional Wikipedia writer from The eBook Publisher will ensure that your page is SEO-based and will offer high user engagement. Our Wikipedia copywriters are adept at researching, analyzing, and portraying relevant information for readers to be well aware of the theme and context. Contact us now and connect with our Wikipedia Writers for Hire.
                   </p>
                   
                   
@@ -278,7 +278,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Scottie <span>Wallen</span></h3>
-                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The Publishing Geeks and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
+                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The eBook Publisher and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -291,7 +291,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Charles <span>Phillips</span></h3>
-                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The Publishing Geeks. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
+                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The eBook Publisher. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -317,7 +317,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Paul <span>Bashir</span></h3>
-                     <p>“Thank You to the entire team of The Publishing Geeks for producing my novella. I am outright in love with it.”</p>
+                     <p>“Thank You to the entire team of The eBook Publisher for producing my novella. I am outright in love with it.”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -330,7 +330,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Wendy <span>Sadler</span></h3>
-                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The Publishing Geeks, and I instantly hired them because of their unique and attractive packages. ” </p>
+                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The eBook Publisher, and I instantly hired them because of their unique and attractive packages. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -357,7 +357,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Dale <span>Casas</span></h3>
-                     <p>“I signed up with them and within a week. I was impressed with their past work done for the clients. Their team edited my first book and this time they have ghostwritten a book on my behalf. I have read the whole draft. It is flawless. Good job The Publishing Geeks! ” </p>
+                     <p>“I signed up with them and within a week. I was impressed with their past work done for the clients. Their team edited my first book and this time they have ghostwritten a book on my behalf. I have read the whole draft. It is flawless. Good job The eBook Publisher! ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -400,7 +400,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Zachary <span> Lynch</span></h3>
-                     <p>“The Publishing Geeks has a dedicated writing team, no doubt. My clients loved the articles. The first impression was great with the team. I am working on a new project of blogs and articles, and I will surely sign up with you people again. 100% recommended for ghostwriting services. ”</p>
+                     <p>“The eBook Publisher has a dedicated writing team, no doubt. My clients loved the articles. The first impression was great with the team. I am working on a new project of blogs and articles, and I will surely sign up with you people again. 100% recommended for ghostwriting services. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -414,7 +414,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Jules <span>Anong</span></h3>
-                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The Publishing Geeks assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
+                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The eBook Publisher assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -428,7 +428,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Eoin <span>Joseph</span></h3>
-                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The Publishing Geeks and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
+                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The eBook Publisher and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>

@@ -144,7 +144,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Scottie <span>Wallen</span></h3>
-                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The Publishing Geeks and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
+                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The eBook Publisher and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -157,7 +157,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Charles <span>Phillips</span></h3>
-                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The Publishing Geeks. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
+                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The eBook Publisher. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -183,7 +183,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Paul <span>Bashir</span></h3>
-                     <p>“Thank You to the entire team of The Publishing Geeks for producing my novella. I am outright in love with it.”</p>
+                     <p>“Thank You to the entire team of The eBook Publisher for producing my novella. I am outright in love with it.”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -196,7 +196,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Wendy <span>Sadler</span></h3>
-                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The Publishing Geeks, and I instantly hired them because of their unique and attractive packages. ” </p>
+                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The eBook Publisher, and I instantly hired them because of their unique and attractive packages. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -280,7 +280,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Jules <span>Anong</span></h3>
-                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The Publishing Geeks assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
+                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The eBook Publisher assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -294,7 +294,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Eoin <span>Joseph</span></h3>
-                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The Publishing Geeks and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
+                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The eBook Publisher and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>

@@ -8,7 +8,7 @@
    <meta name="csrf-token" content="{{ csrf_token() }}">
    <title>@yield('title') - Top Ghostwriting Agency in Ashburn, Virginia </title>
    <meta name="description"
-      content=" The Publishing Geeks is the Top Ghostwriting Agency in Los Angeles, California. Hire the best ghostwriting company with affordable packages. Contact us.">
+      content=" The eBook Publisher is the Top Ghostwriting Agency in Los Angeles, California. Hire the best ghostwriting company with affordable packages. Contact us.">
    <link rel="stylesheet" href="assets/css/layout.css">
    <link rel="stylesheet" href="assets/css/responsive.css">
    <link rel="stylesheet" href="assets/css/style.css">
@@ -466,7 +466,7 @@
                <a href="tel:800 381 0814">800 381 0814</a>
             </li>
             <li>
-               <img src="assets/images/logo.png">
+               <img src="assets/images/6.svg">
             </li>
             <li>
                <div class="social-icons">
@@ -486,7 +486,7 @@
             <div class="col-md-4">
                <div class="ftr-head-1">
                   <span>About Us</span>
-                  <p>The Publishing Geeks is a professional ghostwriting company known for its open communication and
+                  <p>The eBook Publisher is a professional ghostwriting company known for its open communication and
                      unparalleled services at affordable prices. We aim to deliver promising writing and top-notch
                      content to keep our clientele satisfied.</p>
 
@@ -589,7 +589,7 @@
                </div>
             </div>
          </div>
-         <p class="copy-para">©2023 The Publishing Geeks. All Rights Reserved.</p>
+         <p class="copy-para">©2023 The eBook Publisher. All Rights Reserved.</p>
       </div>
    </section>
    <!-- Footer -->

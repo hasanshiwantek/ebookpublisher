@@ -8,7 +8,7 @@
     <div class="inner-head">
       <!-- <span>Brilliance Personified</span> -->
       <h1>What <span>Customers</span> Say</h1>
-      <p>Here is what our valued clients have to say about The Publishing Geeks. Our ghostwriters are acknowledged <br> throughout the world because of their
+      <p>Here is what our valued clients have to say about The eBook Publisher. Our ghostwriters are acknowledged <br> throughout the world because of their
         creative work ethic.
       </p>
       <ul class="inner-banner-cta">
@@ -54,7 +54,7 @@
           <img src="assets/images/coma.png">
           <img src="assets/images/star.png" class="star-img">
           <span>Great Quality!</span>
-          <p>“Working with The Publishing Geeks was a worthy experience, and they have helped me get my book published. From start to finish they were with me throughout the process and provided me comprehensive ghostwriting services to ensure that the book was highly appealing one. The best thing about them is the remarkable effort they have put in for the promotion of my book also. Hence, within a span of few months, I got better following with effective social media campaigns.”</p>
+          <p>“Working with The eBook Publisher was a worthy experience, and they have helped me get my book published. From start to finish they were with me throughout the process and provided me comprehensive ghostwriting services to ensure that the book was highly appealing one. The best thing about them is the remarkable effort they have put in for the promotion of my book also. Hence, within a span of few months, I got better following with effective social media campaigns.”</p>
           <strong>Erik Slavic</strong>
         </div>
       </div>
@@ -85,7 +85,7 @@
           <img src="assets/images/coma.png">
           <img src="assets/images/star.png" class="star-img">
           <span>Great Quality!</span>
-          <p>“I was not sure about how to write a children’s book, as it was my first time. I was not able to align my thoughts and I was totally lost. The Publishing Geeks team of experts changed my luck with proper consultation and helped me overcome the uncertainties and then they assisted me to publish and write my first children’s book”.
+          <p>“I was not sure about how to write a children’s book, as it was my first time. I was not able to align my thoughts and I was totally lost. The eBook Publisher team of experts changed my luck with proper consultation and helped me overcome the uncertainties and then they assisted me to publish and write my first children’s book”.
           </p>
           <strong>Jennifer Simmons
           </strong>
@@ -107,7 +107,7 @@
           <img src="assets/images/coma.png">
           <img src="assets/images/star.png" class="star-img">
           <span>Great Quality!</span>
-          <p>“It was really brilliant effort by The Publishing Geeks who have helped me draft and publish a novel. I was working on it for quite a long time and they have helped me to go to the next level and get acknowledged as an author.”
+          <p>“It was really brilliant effort by The eBook Publisher who have helped me draft and publish a novel. I was working on it for quite a long time and they have helped me to go to the next level and get acknowledged as an author.”
           </p>
           <strong>Paul Evans
           </strong>

@@ -12,7 +12,7 @@ class EmailController extends Controller
 
     public function getlead(Request $request){
 
-        $data["title"] = "The Publishing Geeks Lead";
+        $data["title"] = "The eBook Publisher Lead";
         
         foreach(['ahmed9887246@gmail.com'] as $emails)
         Mail::send('emails.leadform', [], function($message)use($emails,$data) {

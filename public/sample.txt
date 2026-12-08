@@ -26,7 +26,7 @@ class EmailController extends Controller
         }
        
 
-        $data["title"] = "The Publishing Geeks Lead";
+        $data["title"] = "The eBook Publisher Lead";
 
 
         $name= $request-> name;
@@ -35,7 +35,7 @@ class EmailController extends Controller
         $message= $request-> message;
         $pageurl= $request-> pageurl;
 
-        $subject = 'The Publishing Geeks Lead';
+        $subject = 'The eBook Publisher Lead';
         $from= "armr90667@gmail.com";
         $msg = $request->get('message');
 

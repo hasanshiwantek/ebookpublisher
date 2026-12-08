@@ -54,7 +54,7 @@
                </h4>
                <div class="news-head-para-st">
                <p>Visuals are the most common type of artwork for a variety of reasons. They push our brains to their limit, opening minds to new ideas and expanding the scope of mental processes. Imagine the impact those amazing eBook cover designs will have on the readers' thoughts. <br>
-                  Surprisingly, the artistic output makes a longer-lasting impression than the writer's greatest work. At The Publishing Geeks, authors can purchase custom works of art for their novels at competitive costs.  <br>
+                  Surprisingly, the artistic output makes a longer-lasting impression than the writer's greatest work. At The eBook Publisher, authors can purchase custom works of art for their novels at competitive costs.  <br>
                   Our illustrators create symbolic illustrations for book covers that accurately depict each word and each page.<br>Make your book stand out with a visually stunning cover design. Our team of expert designers creates the coolest, eye-catching covers that capture the essence of your story and attract readers. <!-- Following are the reasons that make our artists and animators so special: 
                   <ul>
                      <li><i class="fa fa-check" aria-hidden="true"></i>  They Scan-Read Your Book </li>
@@ -307,7 +307,7 @@
             <div class="hd-txt">
                <h4>Creative E-Book Cover Artists Agency </h4>
                <h2>Acquire Mesmerizing <span>Book Art Canvases</span> for Your Heartfelt Novels and Stories </h2>
-               <p>Let's create a fantastic work of art inspired by your writings. The Publishing Geeks houses the best book cover art designs you'll not find elsewhere. In short, they'll engross the finished manuscript slab with your make-believe picture fancies.  </p>
+               <p>Let's create a fantastic work of art inspired by your writings. The eBook Publisher houses the best book cover art designs you'll not find elsewhere. In short, they'll engross the finished manuscript slab with your make-believe picture fancies.  </p>
                <ul class="inner-banner-cta">
                   <li><a href="javascript:;" class="chats">Live Chat Now <i class="fa fa-commenting" aria-hidden="true"></i>
             </a></li>
@@ -345,7 +345,7 @@
                      <span>2</span>
                   </div>
                   <h3> Near-To-Watercolorist Masterpieces </h3>
-                  <p>You receive more than just generic book covers at The Publishing Geeks; you get eye-catching artwork that is truly out of this world. </p>
+                  <p>You receive more than just generic book covers at The eBook Publisher; you get eye-catching artwork that is truly out of this world. </p>
                </div>
             </div>
             <div class="col-sm-4">
@@ -448,7 +448,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Scottie <span>Wallen</span></h3>
-                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The Publishing Geeks and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
+                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The eBook Publisher and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -461,7 +461,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Charles <span>Phillips</span></h3>
-                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The Publishing Geeks. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
+                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The eBook Publisher. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -487,7 +487,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Paul <span>Bashir</span></h3>
-                     <p>“Thank You to the entire team of The Publishing Geeks for producing my novella. I am outright in love with it.”</p>
+                     <p>“Thank You to the entire team of The eBook Publisher for producing my novella. I am outright in love with it.”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -500,7 +500,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Wendy <span>Sadler</span></h3>
-                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The Publishing Geeks, and I instantly hired them because of their unique and attractive packages. ” </p>
+                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The eBook Publisher, and I instantly hired them because of their unique and attractive packages. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -527,7 +527,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Dale <span>Casas</span></h3>
-                     <p>“I signed up with them and within a week. I was impressed with their past work done for the clients. Their team edited my first book and this time they have ghostwritten a book on my behalf. I have read the whole draft. It is flawless. Good job The Publishing Geeks! ” </p>
+                     <p>“I signed up with them and within a week. I was impressed with their past work done for the clients. Their team edited my first book and this time they have ghostwritten a book on my behalf. I have read the whole draft. It is flawless. Good job The eBook Publisher! ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -570,7 +570,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Zachary <span> Lynch</span></h3>
-                     <p>“The Publishing Geeks has a dedicated writing team, no doubt. My clients loved the articles. The first impression was great with the team. I am working on a new project of blogs and articles, and I will surely sign up with you people again. 100% recommended for ghostwriting services. ”</p>
+                     <p>“The eBook Publisher has a dedicated writing team, no doubt. My clients loved the articles. The first impression was great with the team. I am working on a new project of blogs and articles, and I will surely sign up with you people again. 100% recommended for ghostwriting services. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -584,7 +584,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Jules <span>Anong</span></h3>
-                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The Publishing Geeks assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
+                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The eBook Publisher assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -598,7 +598,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Eoin <span>Joseph</span></h3>
-                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The Publishing Geeks and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
+                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The eBook Publisher and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>

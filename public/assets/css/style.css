@@ -815,6 +815,12 @@ section.ficton-cta .inner-banner-cta {
     background-position: center;
 }
 
+.ftr-social li img{
+
+width: 150px !important;
+
+}
+
 ul.ftr-social-links li:nth-child(3) a {
     width: 70%;
 }

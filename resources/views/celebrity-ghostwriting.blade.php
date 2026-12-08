@@ -53,9 +53,9 @@
                <h4>Celebrity Ghostwriting Services
                </h4>
                <div class="news-head-para-st">
-               <p>We understand how busy the life of a celebrity is, and this may be why they do not have time for writing a memoir. Thus, realizing the issue, The Publishing Geeks provides celebrity ghostwriting services so that your fans can get the scoop for the latest updates. Our ghostwriters know the importance of connecting with the fans, and most celebrities miss out because of their occupied lifestyles. The Publishing Geeks will keep the fans informed on their behalf through the latest news, events, memoirs, and biography.
+               <p>We understand how busy the life of a celebrity is, and this may be why they do not have time for writing a memoir. Thus, realizing the issue, The eBook Publisher provides celebrity ghostwriting services so that your fans can get the scoop for the latest updates. Our ghostwriters know the importance of connecting with the fans, and most celebrities miss out because of their occupied lifestyles. The eBook Publisher will keep the fans informed on their behalf through the latest news, events, memoirs, and biography.
                   <br>
-               Whether you are an A-lister, aspirant, or field celebrity, regardless of how large or small your network of fans maybe, The Publishing Geeks is a go-to ghostwriting company with a team of highly qualified celebrity ghostwriters. We undergo comprehensive research making notes from various materials, including interviews, journals, and news reports to compile a book. Our ghostwriters are known for their word choices and patterns with error-free and timely delivery.</p>
+               Whether you are an A-lister, aspirant, or field celebrity, regardless of how large or small your network of fans maybe, The eBook Publisher is a go-to ghostwriting company with a team of highly qualified celebrity ghostwriters. We undergo comprehensive research making notes from various materials, including interviews, journals, and news reports to compile a book. Our ghostwriters are known for their word choices and patterns with error-free and timely delivery.</p>
                <ul class="categories-head-list">
                   <li><i class="fa fa-check" aria-hidden="true"></i>Proficiency in English writing skills</li>
                   <li><i class="fa fa-check" aria-hidden="true"></i>Up to date and well-researched beauty content</li>
@@ -90,7 +90,7 @@
             <div class="bk-story-hd-txt">
                <!-- <h4>Got A Story ?</h4> -->
                <h2>Specialized Celebrity Ghostwriting Service with Up-To-Date and Engaging Content</h2>
-               <p>The Publishing Geeks specializes in writing attention-catching content about celebrities and providing on-point information about their lifestyle to the fans and followers.</p>
+               <p>The eBook Publisher specializes in writing attention-catching content about celebrities and providing on-point information about their lifestyle to the fans and followers.</p>
             </div>
          </div>
          <div class="col-sm-12 p0 story-list-col-bk">
@@ -101,7 +101,7 @@
                      <img src="assets/images/new-home-pg/ghostwriting/celebrity-ghostwriting/icon-1.png">
                   </div>
                   <h4>Goal-Oriented Approach</h4>
-                  <p>One of the main things that a professional celebrity ghostwriting services focuses on is to know what kind of information he/she needs to deliver to the audience. Having a goal-oriented approach is very necessary, and this is what The Publishing Geeks aims to deliver.</p>
+                  <p>One of the main things that a professional celebrity ghostwriting services focuses on is to know what kind of information he/she needs to deliver to the audience. Having a goal-oriented approach is very necessary, and this is what The eBook Publisher aims to deliver.</p>
                </div>
             </div>
             <div class="col-sm-3">
@@ -111,7 +111,7 @@
                      <img src="assets/images/new-home-pg/ghostwriting/celebrity-ghostwriting/icon-2.png">
                   </div>
                   <h4>Larger Network</h4>
-                  <p>At The Publishing Geeks, it is not important that you are a field celebrity, an A-lister, or an aspirant, network does not matter, but the authentic information with proper presentation does. Hence, as a professional celebrity ghostwriting agency, our goal is to provide authentic information that is carried out with a comprehensive research and analysis.</p>
+                  <p>At The eBook Publisher, it is not important that you are a field celebrity, an A-lister, or an aspirant, network does not matter, but the authentic information with proper presentation does. Hence, as a professional celebrity ghostwriting agency, our goal is to provide authentic information that is carried out with a comprehensive research and analysis.</p>
                </div>
             </div>
             <div class="col-sm-3">
@@ -121,7 +121,7 @@
                      <img src="assets/images/new-home-pg/ghostwriting/celebrity-ghostwriting/icon-3.png">
                   </div>
                   <h4>A Spokesperson For Celebrities</h4>
-                  <p>At The Publishing Geeks we know that celebrities are busy people and do not have enough time to interact with their fans. We act as a medium between the two and connect them with cheap celebrity ghostwriting service. Hence, we not only help them interact with the fans despite their busy schedule, but also help them save time and money to a considerable extent.</p>
+                  <p>At The eBook Publisher we know that celebrities are busy people and do not have enough time to interact with their fans. We act as a medium between the two and connect them with cheap celebrity ghostwriting service. Hence, we not only help them interact with the fans despite their busy schedule, but also help them save time and money to a considerable extent.</p>
                </div>
             </div>
             <div class="col-sm-3">
@@ -131,7 +131,7 @@
                      <img src="assets/images/new-home-pg/ghostwriting/celebrity-ghostwriting/icon-4.png">
                   </div>
                   <h4>Experience unparalleled ghostwriting services.</h4>
-                  <p>At The Publishing Geeks you will get to witness unrivaled brilliance when it comes to ghostwriting. Our professionals compose well-versed content that exhibits true shades of professionalism while highlighting creativity.</p>
+                  <p>At The eBook Publisher you will get to witness unrivaled brilliance when it comes to ghostwriting. Our professionals compose well-versed content that exhibits true shades of professionalism while highlighting creativity.</p>
                </div>
             </div>
          </div>
@@ -165,7 +165,7 @@
 <!-- GENRE-SEC -->
 <section class="portfolio-sec-new">
    <h2 class="marque-st">
-      The Publishing Geeks
+      The eBook Publisher
    </h2>
    <div class="container">
       <div class="row">
@@ -262,7 +262,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Scottie <span>Wallen</span></h3>
-                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The Publishing Geeks and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
+                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The eBook Publisher and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -275,7 +275,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Charles <span>Phillips</span></h3>
-                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The Publishing Geeks. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
+                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The eBook Publisher. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -301,7 +301,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Paul <span>Bashir</span></h3>
-                     <p>“Thank You to the entire team of The Publishing Geeks for producing my novella. I am outright in love with it.”</p>
+                     <p>“Thank You to the entire team of The eBook Publisher for producing my novella. I am outright in love with it.”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -314,7 +314,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Wendy <span>Sadler</span></h3>
-                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The Publishing Geeks, and I instantly hired them because of their unique and attractive packages. ” </p>
+                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The eBook Publisher, and I instantly hired them because of their unique and attractive packages. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -341,7 +341,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Dale <span>Casas</span></h3>
-                     <p>“I signed up with them and within a week. I was impressed with their past work done for the clients. Their team edited my first book and this time they have ghostwritten a book on my behalf. I have read the whole draft. It is flawless. Good job The Publishing Geeks! ” </p>
+                     <p>“I signed up with them and within a week. I was impressed with their past work done for the clients. Their team edited my first book and this time they have ghostwritten a book on my behalf. I have read the whole draft. It is flawless. Good job The eBook Publisher! ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -384,7 +384,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Zachary <span> Lynch</span></h3>
-                     <p>“The Publishing Geeks has a dedicated writing team, no doubt. My clients loved the articles. The first impression was great with the team. I am working on a new project of blogs and articles, and I will surely sign up with you people again. 100% recommended for ghostwriting services. ”</p>
+                     <p>“The eBook Publisher has a dedicated writing team, no doubt. My clients loved the articles. The first impression was great with the team. I am working on a new project of blogs and articles, and I will surely sign up with you people again. 100% recommended for ghostwriting services. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -398,7 +398,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Jules <span>Anong</span></h3>
-                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The Publishing Geeks assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
+                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The eBook Publisher assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -412,7 +412,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Eoin <span>Joseph</span></h3>
-                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The Publishing Geeks and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
+                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The eBook Publisher and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>

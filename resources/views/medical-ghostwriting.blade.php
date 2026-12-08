@@ -51,13 +51,13 @@
                <h4><span>Medical Ghostwriting </span>Services
                </h4>
                <div class="news-head-para-st">
-                 <p>At The Publishing Geeks, our writers are experts in health and medical topics, along with modern studies and research. With our solution-based approach, we help you accomplish desired results without any hassle.
+                 <p>At The eBook Publisher, our writers are experts in health and medical topics, along with modern studies and research. With our solution-based approach, we help you accomplish desired results without any hassle.
                      <br>
                      With our medical ghostwriting service, we provide understandable material and our experts spend countless hours researching the topics. With the rise of the pharmaceutical industry, getting information regarding online health technology, medical conditions, and diseases has become easier than ever before.
                      <br>
                   Our editors and proofreaders have earned a reputation for providing flawless editing and proofreading services. They strive to provide expert and error-free content editing services to transform ordinary to extraordinary.</p>
                   <h6>Dedicated Medical Ghostwriting Services</h6>
-                  <p>The Publishing Geeks thrives to introduce medical ghostwriting services near me. Here we aim to provide customers with authentic and up-to-date information related to medical and pharmaceutical details. As a premier medical ghostwriting company, we provide you with the following:
+                  <p>The eBook Publisher thrives to introduce medical ghostwriting services near me. Here we aim to provide customers with authentic and up-to-date information related to medical and pharmaceutical details. As a premier medical ghostwriting company, we provide you with the following:
                   </p>
                   <ul class="categories-head-list">
                      <li><i class="fa fa-check" aria-hidden="true"></i>Proficiency in English writing skills</li>
@@ -91,7 +91,7 @@
             <div class="bk-story-hd-txt">
                <!-- <h4>Got A Story ?</h4> -->
                <h2>Looking For a Team of Professional Medical Ghostwriters Near Me?</h2>
-               <p>The Publishing Geeks comprises a team of NDs, MDs, and Ph.Ds. The information we provide is unambiguously suited for medical students to provide a solution.</p>
+               <p>The eBook Publisher comprises a team of NDs, MDs, and Ph.Ds. The information we provide is unambiguously suited for medical students to provide a solution.</p>
             </div>
          </div>
          <div class="col-sm-12 p0 story-list-col-bk">
@@ -112,7 +112,7 @@
                      <img src="assets/images/new-home-pg/ghostwriting/medical-ghostwriting/icon-2.png">
                   </div>
                   <h4>Organic Beauty Tips</h4>
-                  <p>As an affordable beauty ghostwriting service, The Publishing Geeks has a team of experts who provide tips related to organic beauty. The ghostwriters have significant knowledge regarding organic products that help to enhance the beauty.</p>
+                  <p>As an affordable beauty ghostwriting service, The eBook Publisher has a team of experts who provide tips related to organic beauty. The ghostwriters have significant knowledge regarding organic products that help to enhance the beauty.</p>
                </div>
             </div>
             <div class="col-sm-3">
@@ -122,7 +122,7 @@
                      <img src="assets/images/new-home-pg/ghostwriting/medical-ghostwriting/icon-3.png">
                   </div>
                   <h4>Prompt and Superfast Delivery</h4>
-                  <p>At The Publishing Geeks, we focus on prompt and super-fast delivery, giving utmost importance to the deadlines. Despite our fastest turnaround time, we make sure that our quality is not compromised by any means. Hence, this is the reason why we can provide instant delivery for medical students and professionals before the deadline strikes.</p>
+                  <p>At The eBook Publisher, we focus on prompt and super-fast delivery, giving utmost importance to the deadlines. Despite our fastest turnaround time, we make sure that our quality is not compromised by any means. Hence, this is the reason why we can provide instant delivery for medical students and professionals before the deadline strikes.</p>
                </div>
             </div>
             <div class="col-sm-3">
@@ -132,7 +132,7 @@
                      <img src="assets/images/new-home-pg/ghostwriting/medical-ghostwriting/icon-4.png">
                   </div>
                   <h4>Unique and Exceptional Quality Papers</h4>
-                  <p>At The Publishing Geeks, our focus is to provide flawless medical-related text according to the requirement of the customers. To make sure that the text we provide is plagiarism-free, we conduct rigorous checking via Turnitin and Copyscape.</p>
+                  <p>At The eBook Publisher, our focus is to provide flawless medical-related text according to the requirement of the customers. To make sure that the text we provide is plagiarism-free, we conduct rigorous checking via Turnitin and Copyscape.</p>
                </div>
             </div>
          </div>
@@ -166,7 +166,7 @@
 <!-- GENRE-SEC -->
 <section class="portfolio-sec-new">
    <h2 class="marque-st">
-      The Publishing Geeks
+      The eBook Publisher
    </h2>
    <div class="container">
       <div class="row">
@@ -263,7 +263,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Scottie <span>Wallen</span></h3>
-                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The Publishing Geeks and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
+                     <p>“After completing my book, I decided to hire someone who could edit it as I was only the writer and didn't have the expertise to edit it myself. I approached The eBook Publisher and hired them for this job. They are the masters of their craft. I am delighted with their work!”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -276,7 +276,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Charles <span>Phillips</span></h3>
-                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The Publishing Geeks. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
+                     <p>“When it comes to revealing the storyline of a novel, an author's writing style is quite essential. This strategy is well-understood by the authors on The eBook Publisher. I'm having a good time reading the manuscript, and it's fascinating. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -302,7 +302,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Paul <span>Bashir</span></h3>
-                     <p>“Thank You to the entire team of The Publishing Geeks for producing my novella. I am outright in love with it.”</p>
+                     <p>“Thank You to the entire team of The eBook Publisher for producing my novella. I am outright in love with it.”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -315,7 +315,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Wendy <span>Sadler</span></h3>
-                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The Publishing Geeks, and I instantly hired them because of their unique and attractive packages. ” </p>
+                     <p>“I wanted to get someone who could edit my books on short notice, but most of them were charging a lot of money which I couldn't afford. I found The eBook Publisher, and I instantly hired them because of their unique and attractive packages. ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -342,7 +342,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Dale <span>Casas</span></h3>
-                     <p>“I signed up with them and within a week. I was impressed with their past work done for the clients. Their team edited my first book and this time they have ghostwritten a book on my behalf. I have read the whole draft. It is flawless. Good job The Publishing Geeks! ” </p>
+                     <p>“I signed up with them and within a week. I was impressed with their past work done for the clients. Their team edited my first book and this time they have ghostwritten a book on my behalf. I have read the whole draft. It is flawless. Good job The eBook Publisher! ” </p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -385,7 +385,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Zachary <span> Lynch</span></h3>
-                     <p>“The Publishing Geeks has a dedicated writing team, no doubt. My clients loved the articles. The first impression was great with the team. I am working on a new project of blogs and articles, and I will surely sign up with you people again. 100% recommended for ghostwriting services. ”</p>
+                     <p>“The eBook Publisher has a dedicated writing team, no doubt. My clients loved the articles. The first impression was great with the team. I am working on a new project of blogs and articles, and I will surely sign up with you people again. 100% recommended for ghostwriting services. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -399,7 +399,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Jules <span>Anong</span></h3>
-                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The Publishing Geeks assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
+                     <p>“I write thriller genre usually and am known for it. I was attempting to compose a story with a horror and comedy fusion. The eBook Publisher assistance in that regard was amazing. I requested some amendments, and my assigned author was super nice to do for me. ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
@@ -413,7 +413,7 @@
                <div>
                   <div class="testi-box">
                      <h3>Eoin <span>Joseph</span></h3>
-                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The Publishing Geeks and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
+                     <p>“I write romance novels but since my vacations were pre-planned, I could not complete the one I was working on. I got in touch with The eBook Publisher and asked them to complete the novel. They came up with a perfect ending for the novel, and my readers were in love with it. You guys are the best! ”</p>
                      <div class="testi-star-new">
                         <i class="fa fa-star" aria-hidden="true"></i>
                         <i class="fa fa-star" aria-hidden="true"></i>
