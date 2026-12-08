@@ -51,7 +51,7 @@
                <div class="col-md-2 text-center">
                   <a href="/">
                      <div class="logo">
-                        <img src="assets/images/6.svg">
+                        <img src="assets/images/logo.svg">
                      </div>
                   </a>
                </div>
@@ -466,7 +466,7 @@
                <a href="tel:800 381 0814">800 381 0814</a>
             </li>
             <li>
-               <img src="assets/images/6.svg">
+               <img src="assets/images/logo.svg">
             </li>
             <li>
                <div class="social-icons">
